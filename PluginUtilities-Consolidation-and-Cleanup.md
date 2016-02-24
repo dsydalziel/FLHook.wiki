@@ -251,7 +251,7 @@ A preliminary function audit has been completed. Here are the results:
 |e1efded778afbddb33ee2d79b22708be|event|string itohexs(uint value)|
 |e1efded778afbddb33ee2d79b22708be|JSONBuddy|string itohexs(uint value)|
 |e1efded778afbddb33ee2d79b22708be|MarketFucker|string itohexs(uint value)|
-|cfc61efce6495d4c68de332f15d89865|minecontrol_plugin|string itohexs(uint value)|
+|**cfc61efce6495d4c68de332f15d89865**|minecontrol_plugin|string itohexs(uint value)|
 |e1efded778afbddb33ee2d79b22708be|mobiledocking_plugin|string itohexs(uint value)|
 |e1efded778afbddb33ee2d79b22708be|npc_control|string itohexs(uint value)|
 |e1efded778afbddb33ee2d79b22708be|old_event_plugin|string itohexs(uint value)|
@@ -276,7 +276,7 @@ A preliminary function audit has been completed. Here are the results:
 |2720baef06c4ad5b0f9c970f006098c2|alley|uint HkGetClientIDFromArg(const wstring &wscArg)|
 |2720baef06c4ad5b0f9c970f006098c2|autobuy|uint HkGetClientIDFromArg(const wstring &wscArg)|
 |2720baef06c4ad5b0f9c970f006098c2|base_plugin|uint HkGetClientIDFromArg(const wstring &wscArg)|
-|b73b5e80d33b9c2deec53c028f46da9c|cloak_plugin|uint HkGetClientIDFromArg(const wstring &wscArg)|
+|**b73b5e80d33b9c2deec53c028f46da9c**|cloak_plugin|uint HkGetClientIDFromArg(const wstring &wscArg)|
 |2720baef06c4ad5b0f9c970f006098c2|commoditylimit|uint HkGetClientIDFromArg(const wstring &wscArg)|
 |2720baef06c4ad5b0f9c970f006098c2|event|uint HkGetClientIDFromArg(const wstring &wscArg)|
 |2720baef06c4ad5b0f9c970f006098c2|JSONBuddy|uint HkGetClientIDFromArg(const wstring &wscArg)|
@@ -367,7 +367,7 @@ A preliminary function audit has been completed. Here are the results:
 |1e79c51e5d73dca93b53b42cd0acd767|playercntl_plugin|void HkRelocateClient(uint iClientID, Vector vDestination, Matrix mOrientation)|
 |||
 |**ce57b6a9a9e7363a62b96276fd8373ea**|old_event_plugin|void HkSaveChar(uint iClientID)|
-|9245ef30cbdd03654933a7d92752af34|playercntl_plugin|void HkSaveChar(uint iClientID)|
+|**9245ef30cbdd03654933a7d92752af34**|playercntl_plugin|void HkSaveChar(uint iClientID)|
 |||
 |d66884769ce72858cef78390ecfde382|alley|void HkTempBan(uint client, uint iDuration)|
 |d66884769ce72858cef78390ecfde382|autobuy|void HkTempBan(uint client, uint iDuration)|
@@ -500,10 +500,10 @@ A preliminary function audit has been completed. Here are the results:
 |976837450710016b5539d18bb2e06552|__PLUGIN_TEMPLATE|wstring GetLocation(unsigned int client)|
 |||
 |**3dc8d506c11086b09881fdc75d9cdadc**|cloak_plugin|wstring GetLocation(unsigned int iClientID)|
-|3ce000a7fccde7d59824623b43c996a7|minecontrol_plugin|wstring GetLocation(unsigned int iClientID)|
+|**3ce000a7fccde7d59824623b43c996a7**|minecontrol_plugin|wstring GetLocation(unsigned int iClientID)|
 |**3dc8d506c11086b09881fdc75d9cdadc**|mobiledocking_plugin|wstring GetLocation(unsigned int iClientID)|
-|e1b39778fc358cd76a869a1d1f978437|old_event_plugin|wstring GetLocation(unsigned int iClientID)|
-|e1b39778fc358cd76a869a1d1f978437|playercntl_plugin|wstring GetLocation(unsigned int iClientID)|
+|**e1b39778fc358cd76a869a1d1f978437**|old_event_plugin|wstring GetLocation(unsigned int iClientID)|
+|**e1b39778fc358cd76a869a1d1f978437**|playercntl_plugin|wstring GetLocation(unsigned int iClientID)|
 |||
 |8470dd6a961217b858de1aa16638ee5c|alley|wstring GetParamToEnd(const wstring &wscLine, wchar_t wcSplitChar, uint iPos)|
 |8470dd6a961217b858de1aa16638ee5c|autobuy|wstring GetParamToEnd(const wstring &wscLine, wchar_t wcSplitChar, uint iPos)|
