@@ -1,17 +1,17 @@
 Most plugins have their own copies of PluginUtilities.cpp and PluginUtilities.h, some of them are different, some contain old code - it drives me nuts just knowing about it. So here's the plan:
 
-  1. [Create a shared PluginUtilities project in the solution](#1)
-  1. [Audit all the copies of both files to find what's actually different](#2)
-  1. [Consolidate functions in to a single pair of source files and remove redundant code](#3)
-  1. [Add a reference to the shared project from each plugin that uses the utilities] (#4)
-  1. [Remove local plugin copies of PluginUtilities.cpp and PluginUtilities.h] (#5)
+  1. [Create a shared PluginUtilities project in the solution](#s1)
+  1. [Audit all the copies of both files to find what's actually different](#s2)
+  1. [Consolidate functions in to a single pair of source files and remove redundant code](#s3)
+  1. [Add a reference to the shared project from each plugin that uses the utilities] (#s4)
+  1. [Remove local plugin copies of PluginUtilities.cpp and PluginUtilities.h] (#s5)
 
 ---
-### Create a shared PluginUtilities project in the solution <a id="1"></a>
+### Create a shared PluginUtilities project in the solution <a id="s1"></a>
 
 _Updates and relevant commit IDs to come_
 
-### Audit all the copies of both files to find what's actually different <a id="2"></a>
+### Audit all the copies of both files to find what's actually different <a id="s2"></a>
 A preliminary function audit has been completed. Here are the results:
 
 | MD5 sum of function | Plugin | Function declaration |
@@ -583,14 +583,14 @@ A preliminary function audit has been completed. Here are the results:
 |837c40c8a2598197ef0008265338282b|old_event_plugin|wstring VectorToSectorCoord(uint iSystemID, Vector vPos)|
 |837c40c8a2598197ef0008265338282b|playercntl_plugin|wstring VectorToSectorCoord(uint iSystemID, Vector vPos)|
 
-### Consolidate functions in to a single pair of source files and remove redundant code <a id="3"></a>
+### Consolidate functions in to a single pair of source files and remove redundant code <a id="s3"></a>
 
 _Updates and relevant commit IDs to come_
 
-### Add a reference to the shared project from each plugin that uses the utilities <a id="4"></a>
+### Add a reference to the shared project from each plugin that uses the utilities <a id="s4"></a>
 
 _Updates and relevant commit IDs to come_
 
-### Remove local plugin copies of PluginUtilities.cpp and PluginUtilities.h <a id="5"></a>
+### Remove local plugin copies of PluginUtilities.cpp and PluginUtilities.h <a id="s5"></a>
 
 _Updates and relevant commit IDs to come_
