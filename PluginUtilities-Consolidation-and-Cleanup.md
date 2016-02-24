@@ -38,15 +38,15 @@ A preliminary function audit has been completed. Here are the results:
 |95833687dc90fe0f45307025676d452d|old_event_plugin|bool IsInRange(uint iClientID, float fDistance)|
 |95833687dc90fe0f45307025676d452d|playercntl_plugin|bool IsInRange(uint iClientID, float fDistance)|
 |||
-|1ca6d330757a26916dc4f7684c5c6892|alley|CAccount* HkGetAccountByClientID(uint client)|
-|1ca6d330757a26916dc4f7684c5c6892|autobuy|CAccount* HkGetAccountByClientID(uint client)|
-|1ca6d330757a26916dc4f7684c5c6892|base_plugin|CAccount* HkGetAccountByClientID(uint client)|
-|1ca6d330757a26916dc4f7684c5c6892|commoditylimit|CAccount* HkGetAccountByClientID(uint client)|
-|1ca6d330757a26916dc4f7684c5c6892|event|CAccount* HkGetAccountByClientID(uint client)|
-|1ca6d330757a26916dc4f7684c5c6892|JSONBuddy|CAccount* HkGetAccountByClientID(uint client)|
-|1ca6d330757a26916dc4f7684c5c6892|MarketFucker|CAccount* HkGetAccountByClientID(uint client)|
-|1ca6d330757a26916dc4f7684c5c6892|npc_control|CAccount* HkGetAccountByClientID(uint client)|
-|1ca6d330757a26916dc4f7684c5c6892|__PLUGIN_TEMPLATE|CAccount* HkGetAccountByClientID(uint client)|
+|1ca6d330757a26916dc4f7684c5c6892|alley|CAccount* HkGetAccountByClientID(uint **client**)|
+|1ca6d330757a26916dc4f7684c5c6892|autobuy|CAccount* HkGetAccountByClientID(uint **client**)|
+|1ca6d330757a26916dc4f7684c5c6892|base_plugin|CAccount* HkGetAccountByClientID(uint **client**)|
+|1ca6d330757a26916dc4f7684c5c6892|commoditylimit|CAccount* HkGetAccountByClientID(uint **client**)|
+|1ca6d330757a26916dc4f7684c5c6892|event|CAccount* HkGetAccountByClientID(uint **client**)|
+|1ca6d330757a26916dc4f7684c5c6892|JSONBuddy|CAccount* HkGetAccountByClientID(uint **client**)|
+|1ca6d330757a26916dc4f7684c5c6892|MarketFucker|CAccount* HkGetAccountByClientID(uint **client**)|
+|1ca6d330757a26916dc4f7684c5c6892|npc_control|CAccount* HkGetAccountByClientID(uint **client**)|
+|1ca6d330757a26916dc4f7684c5c6892|__PLUGIN_TEMPLATE|CAccount* HkGetAccountByClientID(uint **client**)|
 |||
 |1f3e54945e43385f97bae64b957f5eed|cloak_plugin|CAccount* HkGetAccountByClientID(uint iClientID)|
 |1f3e54945e43385f97bae64b957f5eed|minecontrol_plugin|CAccount* HkGetAccountByClientID(uint iClientID)|
