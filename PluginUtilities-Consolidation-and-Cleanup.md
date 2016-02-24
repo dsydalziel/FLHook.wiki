@@ -88,9 +88,9 @@ A preliminary function audit has been completed. Here are the results:
 |b92b440715dde91162f8529de11c2f9d|old_event_plugin|HK_ERROR HkAddEquip(const wstring &wscCharname, uint iGoodID, const string &scHardpoint)|
 |b92b440715dde91162f8529de11c2f9d|playercntl_plugin|HK_ERROR HkAddEquip(const wstring &wscCharname, uint iGoodID, const string &scHardpoint)|
 |||
-|**2cbe2009f58b788456043fe69bd53c99**|minecontrol_plugin|HK_ERROR HkAddEquip(const wstring &wscCharname, uint iGoodID, const string &scHardpoint, bool bMounted)|
+|2cbe2009f58b788456043fe69bd53c99|minecontrol_plugin|HK_ERROR HkAddEquip(const wstring &wscCharname, uint iGoodID, const string &scHardpoint, bool bMounted)|
 |||
-|**e072e0174b3279a5d4744614f9757ad8**|minecontrol_plugin|HK_ERROR HkAntiCheat(const wstring &wscCharname)|
+|e072e0174b3279a5d4744614f9757ad8|minecontrol_plugin|HK_ERROR HkAntiCheat(const wstring &wscCharname)|
 |||
 |d0d15fa9063781dcbf96fb00684c6773|old_event_plugin|HK_ERROR HkAntiCheat(uint iClientID)|
 |d0d15fa9063781dcbf96fb00684c6773|playercntl_plugin|HK_ERROR HkAntiCheat(uint iClientID)|
