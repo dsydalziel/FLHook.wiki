@@ -154,15 +154,15 @@ A preliminary function audit has been completed. Here are the results:
 |8c2925ad1636ac6b393986710348c246|old_event_plugin|HK_ERROR HKGetShipValue(const wstring &wscCharname, float &fValue)|
 |8c2925ad1636ac6b393986710348c246|playercntl_plugin|HK_ERROR HKGetShipValue(const wstring &wscCharname, float &fValue)|
 |||
-|f9b87a428438887fad3570a042cbdeed|alley|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
-|f9b87a428438887fad3570a042cbdeed|autobuy|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
-|f9b87a428438887fad3570a042cbdeed|base_plugin|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
-|f9b87a428438887fad3570a042cbdeed|commoditylimit|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
-|f9b87a428438887fad3570a042cbdeed|event|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
-|f9b87a428438887fad3570a042cbdeed|JSONBuddy|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
-|f9b87a428438887fad3570a042cbdeed|MarketFucker|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
-|f9b87a428438887fad3570a042cbdeed|npc_control|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
-|f9b87a428438887fad3570a042cbdeed|__PLUGIN_TEMPLATE|HK_ERROR HkInstantDock(uint client, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|alley|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|autobuy|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|base_plugin|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|commoditylimit|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|event|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|JSONBuddy|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|MarketFucker|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|npc_control|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
+|f9b87a428438887fad3570a042cbdeed|__PLUGIN_TEMPLATE|HK_ERROR HkInstantDock(uint **client**, uint iDockObj)|
 |||
 |b84ab554630e5b26fde7d4f84bcec19f|cloak_plugin|HK_ERROR HkInstantDock(uint iClientID, uint iDockObj)|
 |b84ab554630e5b26fde7d4f84bcec19f|minecontrol_plugin|HK_ERROR HkInstantDock(uint iClientID, uint iDockObj)|
@@ -318,15 +318,15 @@ A preliminary function audit has been completed. Here are the results:
 |**11a839ea8c4f490887ee0c05bdbc03e3**|old_event_plugin|void FormatSendChat(uint iToClientID, const wstring &wscSender, const wstring &wscText, const wstring &wscTextColor)|
 |dc11a9f071e8cc3a96a5a3f5e2c3688c|playercntl_plugin|void FormatSendChat(uint iToClientID, const wstring &wscSender, const wstring &wscText, const wstring &wscTextColor)|
 |||
-|3d7cc840ec7a7c5e5e8102f760af74c0|alley|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
-|3d7cc840ec7a7c5e5e8102f760af74c0|autobuy|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
-|3d7cc840ec7a7c5e5e8102f760af74c0|base_plugin|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
-|3d7cc840ec7a7c5e5e8102f760af74c0|commoditylimit|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
-|3d7cc840ec7a7c5e5e8102f760af74c0|event|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
-|3d7cc840ec7a7c5e5e8102f760af74c0|JSONBuddy|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
-|3d7cc840ec7a7c5e5e8102f760af74c0|MarketFucker|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
-|3d7cc840ec7a7c5e5e8102f760af74c0|npc_control|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
-|3d7cc840ec7a7c5e5e8102f760af74c0|__PLUGIN_TEMPLATE|void HkChangeIDSString(uint client, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|alley|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|autobuy|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|base_plugin|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|commoditylimit|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|event|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|JSONBuddy|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|MarketFucker|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|npc_control|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
+|3d7cc840ec7a7c5e5e8102f760af74c0|__PLUGIN_TEMPLATE|void HkChangeIDSString(uint **client**, uint ids, const wstring &text)|
 |||
 |5e9214ef2358e1f750b5d0d04acd9412|cloak_plugin|void HkChangeIDSString(uint iClientID, uint ids, const wstring &text)|
 |5e9214ef2358e1f750b5d0d04acd9412|minecontrol_plugin|void HkChangeIDSString(uint iClientID, uint ids, const wstring &text)|
@@ -350,15 +350,15 @@ A preliminary function audit has been completed. Here are the results:
 |94fecac55450541ff8fd43fca9c552e0|old_event_plugin|void HkDelayedKick(uint iClientID, uint secs)|
 |94fecac55450541ff8fd43fca9c552e0|playercntl_plugin|void HkDelayedKick(uint iClientID, uint secs)|
 |||
-|8a1b9248f4a24ed79af052de464e387e|alley|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
-|8a1b9248f4a24ed79af052de464e387e|autobuy|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
-|8a1b9248f4a24ed79af052de464e387e|base_plugin|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
-|8a1b9248f4a24ed79af052de464e387e|commoditylimit|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
-|8a1b9248f4a24ed79af052de464e387e|event|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
-|8a1b9248f4a24ed79af052de464e387e|JSONBuddy|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
-|8a1b9248f4a24ed79af052de464e387e|MarketFucker|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
-|8a1b9248f4a24ed79af052de464e387e|npc_control|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
-|8a1b9248f4a24ed79af052de464e387e|__PLUGIN_TEMPLATE|void HkRelocateClient(uint client, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|alley|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|autobuy|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|base_plugin|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|commoditylimit|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|event|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|JSONBuddy|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|MarketFucker|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|npc_control|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
+|8a1b9248f4a24ed79af052de464e387e|__PLUGIN_TEMPLATE|void HkRelocateClient(uint **client**, Vector vDestination, Matrix mOrientation)|
 |||
 |1e79c51e5d73dca93b53b42cd0acd767|cloak_plugin|void HkRelocateClient(uint iClientID, Vector vDestination, Matrix mOrientation)|
 |1e79c51e5d73dca93b53b42cd0acd767|minecontrol_plugin|void HkRelocateClient(uint iClientID, Vector vDestination, Matrix mOrientation)|
@@ -369,15 +369,15 @@ A preliminary function audit has been completed. Here are the results:
 |**ce57b6a9a9e7363a62b96276fd8373ea**|old_event_plugin|void HkSaveChar(uint iClientID)|
 |**9245ef30cbdd03654933a7d92752af34**|playercntl_plugin|void HkSaveChar(uint iClientID)|
 |||
-|d66884769ce72858cef78390ecfde382|alley|void HkTempBan(uint client, uint iDuration)|
-|d66884769ce72858cef78390ecfde382|autobuy|void HkTempBan(uint client, uint iDuration)|
-|d66884769ce72858cef78390ecfde382|base_plugin|void HkTempBan(uint client, uint iDuration)|
-|d66884769ce72858cef78390ecfde382|commoditylimit|void HkTempBan(uint client, uint iDuration)|
-|d66884769ce72858cef78390ecfde382|event|void HkTempBan(uint client, uint iDuration)|
-|d66884769ce72858cef78390ecfde382|JSONBuddy|void HkTempBan(uint client, uint iDuration)|
-|d66884769ce72858cef78390ecfde382|MarketFucker|void HkTempBan(uint client, uint iDuration)|
-|d66884769ce72858cef78390ecfde382|npc_control|void HkTempBan(uint client, uint iDuration)|
-|d66884769ce72858cef78390ecfde382|__PLUGIN_TEMPLATE|void HkTempBan(uint client, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|alley|void HkTempBan(uint **client**, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|autobuy|void HkTempBan(uint **client**, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|base_plugin|void HkTempBan(uint **client**, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|commoditylimit|void HkTempBan(uint **client**, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|event|void HkTempBan(uint **client**, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|JSONBuddy|void HkTempBan(uint **client**, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|MarketFucker|void HkTempBan(uint **client**, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|npc_control|void HkTempBan(uint **client**, uint iDuration)|
+|d66884769ce72858cef78390ecfde382|__PLUGIN_TEMPLATE|void HkTempBan(uint **client**, uint iDuration)|
 |||
 |6098d7dd351e101968ffa16f598a48e6|cloak_plugin|void HkTempBan(uint iClientID, uint iDuration)|
 |6098d7dd351e101968ffa16f598a48e6|minecontrol_plugin|void HkTempBan(uint iClientID, uint iDuration)|
@@ -407,15 +407,15 @@ A preliminary function audit has been completed. Here are the results:
 |||
 |8217d7492be18052e204934926f09f71|playercntl_plugin|void PMLogging(const char *szString, ...)|
 |||
-|68f23f4111448cbf8796bd760daeda40|alley|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
-|68f23f4111448cbf8796bd760daeda40|autobuy|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
-|68f23f4111448cbf8796bd760daeda40|base_plugin|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
-|68f23f4111448cbf8796bd760daeda40|commoditylimit|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
-|68f23f4111448cbf8796bd760daeda40|event|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
-|68f23f4111448cbf8796bd760daeda40|JSONBuddy|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
-|68f23f4111448cbf8796bd760daeda40|MarketFucker|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
-|68f23f4111448cbf8796bd760daeda40|npc_control|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
-|68f23f4111448cbf8796bd760daeda40|__PLUGIN_TEMPLATE|void PrintLocalUserCmdText(uint client, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|alley|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|autobuy|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|base_plugin|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|commoditylimit|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|event|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|JSONBuddy|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|MarketFucker|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|npc_control|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
+|68f23f4111448cbf8796bd760daeda40|__PLUGIN_TEMPLATE|void PrintLocalUserCmdText(uint **client**, const wstring &wscMsg, float fDistance)|
 |||
 |e7cccc5f875ad972e5824aebc8b8c88a|cloak_plugin|void PrintLocalUserCmdText(uint iClientID, const wstring &wscMsg, float fDistance)|
 |e7cccc5f875ad972e5824aebc8b8c88a|minecontrol_plugin|void PrintLocalUserCmdText(uint iClientID, const wstring &wscMsg, float fDistance)|
@@ -489,15 +489,15 @@ A preliminary function audit has been completed. Here are the results:
 |||
 |2ee735627e88a1636b657aec66ed54af|playercntl_plugin|void WriteMiniDump(struct _EXCEPTION_POINTERS *pExceptionInfo)|
 |||
-|976837450710016b5539d18bb2e06552|alley|wstring GetLocation(unsigned int client)|
-|976837450710016b5539d18bb2e06552|autobuy|wstring GetLocation(unsigned int client)|
-|976837450710016b5539d18bb2e06552|base_plugin|wstring GetLocation(unsigned int client)|
-|976837450710016b5539d18bb2e06552|commoditylimit|wstring GetLocation(unsigned int client)|
-|976837450710016b5539d18bb2e06552|event|wstring GetLocation(unsigned int client)|
-|976837450710016b5539d18bb2e06552|JSONBuddy|wstring GetLocation(unsigned int client)|
-|976837450710016b5539d18bb2e06552|MarketFucker|wstring GetLocation(unsigned int client)|
-|976837450710016b5539d18bb2e06552|npc_control|wstring GetLocation(unsigned int client)|
-|976837450710016b5539d18bb2e06552|__PLUGIN_TEMPLATE|wstring GetLocation(unsigned int client)|
+|976837450710016b5539d18bb2e06552|alley|wstring GetLocation(unsigned int **client**)|
+|976837450710016b5539d18bb2e06552|autobuy|wstring GetLocation(unsigned int **client**)|
+|976837450710016b5539d18bb2e06552|base_plugin|wstring GetLocation(unsigned int **client**)|
+|976837450710016b5539d18bb2e06552|commoditylimit|wstring GetLocation(unsigned int **client**)|
+|976837450710016b5539d18bb2e06552|event|wstring GetLocation(unsigned int **client**)|
+|976837450710016b5539d18bb2e06552|JSONBuddy|wstring GetLocation(unsigned int **client**)|
+|976837450710016b5539d18bb2e06552|MarketFucker|wstring GetLocation(unsigned int **client**)|
+|976837450710016b5539d18bb2e06552|npc_control|wstring GetLocation(unsigned int **client**)|
+|976837450710016b5539d18bb2e06552|__PLUGIN_TEMPLATE|wstring GetLocation(unsigned int **client**)|
 |||
 |**3dc8d506c11086b09881fdc75d9cdadc**|cloak_plugin|wstring GetLocation(unsigned int iClientID)|
 |**3ce000a7fccde7d59824623b43c996a7**|minecontrol_plugin|wstring GetLocation(unsigned int iClientID)|
@@ -534,15 +534,15 @@ A preliminary function audit has been completed. Here are the results:
 |ffa78fa396011409ee6e160e48947b89|playercntl_plugin|wstring GetTimeString(bool bLocalTime)|
 |ffa78fa396011409ee6e160e48947b89|__PLUGIN_TEMPLATE|wstring GetTimeString(bool bLocalTime)|
 |||
-|34efb3fc0f83df39f8bd00be114d3258|alley|wstring HkGetAccountIDByClientID(uint client)|
-|34efb3fc0f83df39f8bd00be114d3258|autobuy|wstring HkGetAccountIDByClientID(uint client)|
-|34efb3fc0f83df39f8bd00be114d3258|base_plugin|wstring HkGetAccountIDByClientID(uint client)|
-|34efb3fc0f83df39f8bd00be114d3258|commoditylimit|wstring HkGetAccountIDByClientID(uint client)|
-|34efb3fc0f83df39f8bd00be114d3258|event|wstring HkGetAccountIDByClientID(uint client)|
-|34efb3fc0f83df39f8bd00be114d3258|JSONBuddy|wstring HkGetAccountIDByClientID(uint client)|
-|34efb3fc0f83df39f8bd00be114d3258|MarketFucker|wstring HkGetAccountIDByClientID(uint client)|
-|34efb3fc0f83df39f8bd00be114d3258|npc_control|wstring HkGetAccountIDByClientID(uint client)|
-|34efb3fc0f83df39f8bd00be114d3258|__PLUGIN_TEMPLATE|wstring HkGetAccountIDByClientID(uint client)|
+|34efb3fc0f83df39f8bd00be114d3258|alley|wstring HkGetAccountIDByClientID(uint **client**)|
+|34efb3fc0f83df39f8bd00be114d3258|autobuy|wstring HkGetAccountIDByClientID(uint **client**)|
+|34efb3fc0f83df39f8bd00be114d3258|base_plugin|wstring HkGetAccountIDByClientID(uint **client**)|
+|34efb3fc0f83df39f8bd00be114d3258|commoditylimit|wstring HkGetAccountIDByClientID(uint **client**)|
+|34efb3fc0f83df39f8bd00be114d3258|event|wstring HkGetAccountIDByClientID(uint **client**)|
+|34efb3fc0f83df39f8bd00be114d3258|JSONBuddy|wstring HkGetAccountIDByClientID(uint **client**)|
+|34efb3fc0f83df39f8bd00be114d3258|MarketFucker|wstring HkGetAccountIDByClientID(uint **client**)|
+|34efb3fc0f83df39f8bd00be114d3258|npc_control|wstring HkGetAccountIDByClientID(uint **client**)|
+|34efb3fc0f83df39f8bd00be114d3258|__PLUGIN_TEMPLATE|wstring HkGetAccountIDByClientID(uint **client**)|
 |||
 |5481c0965b0f1e12915e783556f46613|cloak_plugin|wstring HkGetAccountIDByClientID(uint iClientID)|
 |5481c0965b0f1e12915e783556f46613|minecontrol_plugin|wstring HkGetAccountIDByClientID(uint iClientID)|
