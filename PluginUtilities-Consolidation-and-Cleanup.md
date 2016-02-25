@@ -9,7 +9,7 @@ Most plugins have their own copies of PluginUtilities.cpp and PluginUtilities.h,
 ---
 ### Create a shared PluginUtilities project in the solution <a id="s1"></a>
 
-_Updates and relevant commit IDs to come_
+  * [Created shared PluginUtilities project](https://github.com/dsydalziel/FLHook/commit/2d236760dfccbeee2eafbc64795c17d38fdd6d3e)
 
 ### Audit all the copies of both files to find what's actually different <a id="s2"></a>
 A preliminary function audit has been completed. Here are the results:
@@ -585,11 +585,11 @@ A preliminary function audit has been completed. Here are the results:
 
 ### Consolidate functions in to a single pair of source files and remove redundant code <a id="s3"></a>
 
-_Updates and relevant commit IDs to come_
+  * [First real pass at PluginUtilities.cpp, linked template plugin to the shared project](https://github.com/dsydalziel/FLHook/commit/08daceea6c3cd857e221714d8d7792e5705aaf34)
 
 ### Add a reference to the shared project from each plugin that uses the utilities <a id="s4"></a>
 
-_Updates and relevant commit IDs to come_
+  * [Linked plugin template to PluginUtilities project ](https://github.com/dsydalziel/FLHook/commit/64fe73cb7272268996dcd5d57c5845aeaaee7155)
 
 ### Remove local plugin copies of PluginUtilities.cpp and PluginUtilities.h <a id="s5"></a>
 
