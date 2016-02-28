@@ -2,14 +2,15 @@ Most plugins have their own copies of PluginUtilities.cpp and PluginUtilities.h,
 
   1. [Create a shared PluginUtilities project in the solution](#s1)
   1. [Audit all the copies of both files to find what's actually different](#s2)
-  1. [Consolidate functions in to a single pair of source files and remove redundant code](#s3)
   1. [Add a reference to the shared project from each plugin that uses the utilities] (#s4)
   1. [Remove local plugin copies of PluginUtilities.cpp and PluginUtilities.h] (#s5)
 
 ---
 ### Create a shared PluginUtilities project in the solution <a id="s1"></a>
 
-_Updates and relevant commit IDs to come_
+  * [Created shared PluginUtilities project](https://github.com/dsydalziel/FLHook/commit/50819cb889ce054ebe746ca6ebf566c715ea8866)
+
+Using the information in the table below (and other observations made while doing the work), a consolidated common set of functions used across various plugins has been produced. Functions with minor/meaningless differences (such as args/vars called client as opposed to iClientID) have been merged. 
 
 ### Audit all the copies of both files to find what's actually different <a id="s2"></a>
 A preliminary function audit has been completed. Here are the results:
@@ -583,14 +584,19 @@ A preliminary function audit has been completed. Here are the results:
 |837c40c8a2598197ef0008265338282b|old_event_plugin|wstring VectorToSectorCoord(uint iSystemID, Vector vPos)|
 |837c40c8a2598197ef0008265338282b|playercntl_plugin|wstring VectorToSectorCoord(uint iSystemID, Vector vPos)|
 
-### Consolidate functions in to a single pair of source files and remove redundant code <a id="s3"></a>
-
-_Updates and relevant commit IDs to come_
-
 ### Add a reference to the shared project from each plugin that uses the utilities <a id="s4"></a>
 
-_Updates and relevant commit IDs to come_
+First the template plugin was done, as a test:
+   * [Linked plugin template to PluginUtilities project](https://github.com/dsydalziel/FLHook/commit/fd7daad0ba43b5c7dee3f604f029153c7ee9f0ca)
+
+As playercntl was the largest (and most finicky) plugin to migrate, it was done in isolation:
+   * [Migrate playercntl plugin to shared PluginUtilities](https://github.com/dsydalziel/FLHook/commit/de8c571612a3f16b3885b92ddd037d46f8890778)
+
+Duplicate definitions of functions were removed from mobiledocking, and it was migrated (along with some more plugins):
+   * [Remove PluginUtilities functions from mobiledocking_plugin/SaveFiles.cpp](https://github.com/dsydalziel/FLHook/commit/2fc539e1723fe880bd9084641e7eea23154a179d)
+   * [Migrate some of the other plugins to PluginUtilities](https://github.com/dsydalziel/FLHook/commit/a69d1167396ea95972cabbfbbf8925370de74ba1)
+   * [Migrate the rest of the plugins to PluginUtilities](https://github.com/dsydalziel/FLHook/commit/7c1e3ef66464f8c906f3386036e418f3a10a3816)
 
 ### Remove local plugin copies of PluginUtilities.cpp and PluginUtilities.h <a id="s5"></a>
 
-_Updates and relevant commit IDs to come_
+Local copies of PluginUtilities.cpp and PluginUtilities.h were removed in the migration commits listed above.
