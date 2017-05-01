@@ -10,20 +10,27 @@ A simple example (I'm sure others could come up with far more interesting things
 
 "Log entry: I am proceeding to Bethlehem Station to find a man named John Doe, who I am told may be able to point me in the direction of the last known whereabouts of a Liberty Rogue who was attempting to smuggle a prototype weapon to the New York system."
 
-3. Player flies to Bethlehem Station and goes to the bar looking for John Doe in the bar. After a couple of tries they talk to Doe and get another clue from his infocard:
+3. Player flies to Bethlehem Station and goes to the bar looking for John Doe. After a couple of tries they talk to Doe and get another clue from his infocard:
 
 "The Rogue was very cautious and didn't want to take the trade lane to the New York system. Last I heard he set off towards the Wilkes-Barre Asteroid Field in search of a jump hole, but was never heard from again and the weapon was never recovered."
 
 4. Player flies off towards the asteroid field, eventually finds the Ogre wreck, and is rewarded with a prototype gun after shooting it.
 
 
-Seems to me like there are tons of possibilities for a framework like this - it could be a new way of leveraging a lot of of the underutilised existing content/systems in Disco, and it does not seem difficult to implement.
+Seems to me like there are tons of possibilities for a system like this - it could be a new way of leveraging a lot of of the existing content and systems in Disco, and it does not seem difficult to implement.
 
 Possible uses:
 
-* Treasure hunt style quests (these could be devised by anyone, or even by lots of people contributing)
-* Faction run lore-based quests/missions
+* Treasure hunt style quests (these could be devised by anyone, or even by multiple people contributing different stages)
+* Story-line quests (could be used by individuals/factions/devs to provide more immersion)
+* Enhance exploration - people could discover and embark on various quests around Sirius, giving them more of a purpose to explore
 
-Basically it just needs a simple interface for mixing/matching the available options to create these quests, and then a way to track progress so that the clue from stage 2 can only be accessed once the player has completed step 1. It could be nice to have an escrow system that people could use to provide the rewards.
+Basically it just needs a simple interface for mixing/matching clue/reward stages to create these quests, and then a way to track progress so that the clue/reward from the next stage stage can only be accessed once the player has completed the previous stage.
 
-The technical possibilities seem pretty extensive. I know we can easily drop in custom infocard content and drop customised loot objects from wrecks dynamically (I've tested this). I'd imagine lots of cool things could be made available to a framework like this, like spawning a temporary jump hole or base somewhere as a prop, or spawning NPC fleets that drop something useful when destroyed (I've not tested these but guessing you have). 
+My simple PoC supports two methods of providing clues/rewards:
+
+1. Modified rumor infocard for bar NPCs to provide a clue
+2. Loot dropped from a wreck that has it's infocard modified to provide a clue (or provide a reward if it's the last stage of the quest)
+3. General object infocard modification for a pop up dialog that can be used in some cases (like /showinfo)
+
+The technical possibilities for adding to this seem endless. Lots of interesting possibilities come to mind like spawning a temporary base or jump hole somewhere as a prop, spawning NPCs that drop something useful when destroyed, and perhaps some special effects that are rarely otherwise used could be leveraged in some cases. I'm sure you can think of more possibilities than I can given your experience.
