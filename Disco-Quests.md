@@ -33,4 +33,4 @@ My simple PoC supports two methods of providing clues/rewards:
 2. Loot dropped from a wreck that has it's infocard modified to provide a clue (or provide a reward if it's the last stage of the quest)
 3. General object infocard modification for a pop up dialog that can be used in some cases (like /showinfo)
 
-The technical possibilities for adding to this seem endless. Lots of interesting possibilities come to mind like spawning a temporary base or jump hole somewhere as a prop, spawning NPCs that drop something useful when destroyed, and perhaps some special effects that are rarely otherwise used could be leveraged in some cases. I'm sure you can think of more possibilities than I can given your experience.
+Lots of interesting possibilities come to mind for re-using existing code/assets to add to the options for making clues/rewards available..
